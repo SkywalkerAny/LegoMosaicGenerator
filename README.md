@@ -17,6 +17,8 @@ A desktop application that turns any photo into a buildable LEGO® mosaic, with 
 
 <img src="docs/images/assembly_guide.png" alt="A page of the PDF assembly guide" width="700">
 
+For more examples and the design choices, see the [project presentation](docs/presentation.pdf).
+
 ## Getting started
 
 You need Python 3 with Tkinter (included on Windows and macOS; on Debian/Ubuntu run `sudo apt install python3-tk`).
